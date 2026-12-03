@@ -1,0 +1,76 @@
+[
+ {
+  "id": "t1",
+  "type": "tab",
+  "label": "AGV telemetría"
+ },
+ {
+  "id": "m1",
+  "type": "mqtt in",
+  "z": "t1",
+  "name": "pose",
+  "topic": "agv_rubik_equipo/agv/pose",
+  "qos": "0",
+  "datatype": "json",
+  "broker": "b1",
+  "x": 120,
+  "y": 80,
+  "wires": [
+   [
+    "d1"
+   ]
+  ]
+ },
+ {
+  "id": "m2",
+  "type": "mqtt in",
+  "z": "t1",
+  "name": "evento",
+  "topic": "agv_rubik_equipo/agv/evento",
+  "qos": "1",
+  "datatype": "json",
+  "broker": "b1",
+  "x": 120,
+  "y": 160,
+  "wires": [
+   [
+    "d2"
+   ]
+  ]
+ },
+ {
+  "id": "d1",
+  "type": "debug",
+  "z": "t1",
+  "name": "pose (x, y, yaw)",
+  "active": true,
+  "complete": "payload",
+  "x": 330,
+  "y": 80,
+  "wires": []
+ },
+ {
+  "id": "d2",
+  "type": "debug",
+  "z": "t1",
+  "name": "eventos (giros / avances)",
+  "active": true,
+  "complete": "payload",
+  "x": 350,
+  "y": 160,
+  "wires": []
+ },
+ {
+  "id": "b1",
+  "type": "mqtt-broker",
+  "name": "HiveMQ",
+  "broker": "broker.hivemq.com",
+  "port": "1883",
+  "clientid": "",
+  "autoConnect": true,
+  "usetls": false,
+  "protocolVersion": "4",
+  "keepalive": "60",
+  "cleansession": true
+ }
+]
