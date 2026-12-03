@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>agv_navigation</name>
+  <version>1.0.0</version>
+  <description>Tracked AGV for a Festo MPS cell: AprilTag start identification, A* planning, IMU-corrected path following, RFID docking and PLC hand-over (ROS 2 Jazzy).</description>
+  <maintainer email="A01665258@tec.mx">Team 2 MR3005C.602</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
